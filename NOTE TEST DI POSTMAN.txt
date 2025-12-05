@@ -1,0 +1,8 @@
+POST http://localhost:3000/api/chat
+body - raw - json
+
+{
+    "conversation": [
+        { "role": "user", "text": "Apa itu GEMINI API?"}
+    ]
+}
